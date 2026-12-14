@@ -1,0 +1,3 @@
+Model,Intercept,MAE,MSE,R2
+Simple Linear Regression (MedInc),0.4446,0.6299,0.7091,0.4589
+Multiple Linear Regression (All 8 Features),2.0719,0.5332,0.5559,0.5758
